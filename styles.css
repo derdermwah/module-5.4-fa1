@@ -1,0 +1,31 @@
+body {
+    background-image: url("car.jpg");
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+}
+h1 {
+    text-align: center;
+    background-color: #b8e5ff;
+    font-family: "Montserrat", "Verdana", sans-serif;
+    border: 2px dotted #17419b;
+    padding: 10px 15px;
+    width: 250px;
+    margin-bottom: 20px;
+}
+p {
+    text-align: justify;
+    font-style: italic;
+    background-color: hsl(203, 14%, 77%);
+    padding: 20px;
+    border: 3px black;
+    border-style: solid dashed double dotted ;
+    width: 500px;
+}
+span {
+    font-style: italic;
+    font-weight: bold;
+    color: blueviolet;
+    margin-left: 2px;
+    margin-right: 5px;
+}
